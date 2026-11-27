@@ -39,7 +39,7 @@
 
 @media (min-width: 992px) {
     .main-navbar {height: 28px;}
-    
+
         .digital-products { padding-top: 97px !important;}
 
     .digital-title {
@@ -215,7 +215,7 @@
     overflow: hidden;
 }
 
-.mobile-carousel .card { max-width: 374px; width: 100%; }
+.mobile-carousel .card { max-width: 374px; width: 100%; margin-top: 16px; }
 
 .mobile-carousel .card-img-top,
 .desktop-cards .card-img-top {
@@ -226,7 +226,7 @@
     margin-top: 32px;
 }
 
-.mobile-carousel .card-img-top { margin-left: 124px; }
+.mobile-carousel .card-img-top { margin-left: 124px; margin-left: auto;  margin-right: auto; }
 .desktop-cards .card-img-top { margin-inline: auto; }
 
 .mobile-carousel .card-body, .desktop-cards .card-body {
@@ -242,7 +242,7 @@
 .mobile-carousel .card-text, .desktop-cards .card-text {
     width: 276px;
     height: 77px;
-    margin: 27px auto 0;
+    margin: 27px auto 0; 
     font-weight: 300; font-size: 14px;
 }
 
